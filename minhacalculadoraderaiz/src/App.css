@@ -9,11 +9,18 @@
   text-align: center;
 }
 
+.brand-caption {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
 .brand-mark {
   display: grid;
   width: 52px;
   height: 52px;
-  margin: 0 auto 22px;
+  margin-bottom: 22px;
+  flex: 0 0 auto;
   place-items: center;
   border: 1px solid #d9e8e2;
   border-radius: 16px;
@@ -33,7 +40,7 @@
 }
 
 .eyebrow {
-  margin-bottom: 10px;
+  margin: 1em 0 10px;
 }
 
 .calculator__header h1 {
@@ -290,6 +297,28 @@
 
   .calculator__header {
     margin-bottom: 26px;
+  }
+
+  .brand-caption {
+    flex-direction: row;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+    margin: 0;
+    border-radius: 10px;
+    font-size: 13px;
+  }
+
+  .eyebrow {
+    margin: 0;
+    font-size: 9px;
+    letter-spacing: 1px;
+    line-height: 1.2;
   }
 
   .calculator__card {

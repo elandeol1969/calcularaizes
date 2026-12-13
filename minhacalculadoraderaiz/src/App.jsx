@@ -74,8 +74,10 @@ function App() {
   return (
     <main className="calculator">
       <header className="calculator__header">
-        <div className="brand-mark" aria-hidden="true">x²</div>
-        <p className="eyebrow">MATEMÁTICA, SEM COMPLICAÇÃO</p>
+        <div className="brand-caption">
+          <div className="brand-mark" aria-hidden="true">x²</div>
+          <p className="eyebrow">MATEMÁTICA, SEM COMPLICAÇÃO</p>
+        </div>
         <h1>Calculadora de raízes</h1>
         <p className="intro">
           Encontre as raízes reais de uma equação do segundo grau.
